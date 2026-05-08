@@ -1,0 +1,7 @@
+glider_name,date,time,battery_type,battery_version,batt_num,serial,remain_capacity,full_charge_capacity,voltage_mV,temperature_K,event
+Angus,03072023,12:36:39,"$R,0",original,0,682,0,9657,16537,296.296872,battery check
+Angus,03072023,12:36:39,"$R,0",original,1,-1,-1,-1,16578,6553.5,battery check
+Angus,03072023,12:36:39,"$R,0",original,2,728,2161,9641,16539,297.203124,battery check
+Angus,03072023,12:36:39,"$R,0",original,3,745,2203,9772,16488,298.296872,battery check
+Angus,03072023,12:36:39,"$R,0",original,4,742,0,9656,16611,298.39844,battery check
+Angus,03072023,12:36:39,"$R,0",original,5,607,2231,9705,16535,298.70312,battery check

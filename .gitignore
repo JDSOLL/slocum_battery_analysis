@@ -1,0 +1,16 @@
+# packaging / build artifacts
+*.egg-info/
+dist/
+build/
+
+# python cache
+__pycache__/
+*.pyc
+
+# mac
+.DS_Store
+
+# optional: local outputs and data
+outputs/
+data/raw/
+data/processed/
